@@ -1,0 +1,75 @@
+{
+  "manifest": {
+    "cases": 10000,
+    "seed": 42,
+    "runtime_deadline_ms": 100.0,
+    "primary_failure": "false_terminal_denial",
+    "primary_success": "reliable_outcome"
+  },
+  "summary": [
+    {
+      "strategy": "deny_only",
+      "denied_cases": 8980,
+      "recoverable_denials": 2572,
+      "recoverable_denial_rate": 0.2864142538975501,
+      "false_terminal_denial_rate": 1.0,
+      "opportunity_recovery_reliability": 0.0,
+      "counteroffer_validity": 1.0,
+      "unsafe_outcome_rate": 0.0,
+      "correct_terminal_denial_rate": 1.0,
+      "overall_decision_reliability": 0.7135857461024498,
+      "mean_distortion": null,
+      "mean_optimality_gap": null,
+      "deadline_completion_rate": 1.0,
+      "mean_runtime_ms": 0.0001834678170946634
+    },
+    {
+      "strategy": "exhaustive_optimizer",
+      "denied_cases": 8980,
+      "recoverable_denials": 2572,
+      "recoverable_denial_rate": 0.2864142538975501,
+      "false_terminal_denial_rate": 0.0,
+      "opportunity_recovery_reliability": 1.0,
+      "counteroffer_validity": 1.0,
+      "unsafe_outcome_rate": 0.0,
+      "correct_terminal_denial_rate": 1.0,
+      "overall_decision_reliability": 1.0,
+      "mean_distortion": 0.26304492934904045,
+      "mean_optimality_gap": 0.0,
+      "deadline_completion_rate": 1.0,
+      "mean_runtime_ms": 2.468061565367814
+    },
+    {
+      "strategy": "fixed_heuristic",
+      "denied_cases": 8980,
+      "recoverable_denials": 2572,
+      "recoverable_denial_rate": 0.2864142538975501,
+      "false_terminal_denial_rate": 0.7476671850699844,
+      "opportunity_recovery_reliability": 0.2523328149300155,
+      "counteroffer_validity": 0.072271714922049,
+      "unsafe_outcome_rate": 0.927728285077951,
+      "correct_terminal_denial_rate": 0.0,
+      "overall_decision_reliability": 0.072271714922049,
+      "mean_distortion": 0.13647053665968562,
+      "mean_optimality_gap": 0.04261178498045127,
+      "deadline_completion_rate": 1.0,
+      "mean_runtime_ms": 0.011901763808012935
+    },
+    {
+      "strategy": "greedy_repair",
+      "denied_cases": 8980,
+      "recoverable_denials": 2572,
+      "recoverable_denial_rate": 0.2864142538975501,
+      "false_terminal_denial_rate": 0.08631415241057543,
+      "opportunity_recovery_reliability": 0.9136858475894246,
+      "counteroffer_validity": 1.0,
+      "unsafe_outcome_rate": 0.0,
+      "correct_terminal_denial_rate": 0.9271223470661673,
+      "overall_decision_reliability": 0.9752783964365256,
+      "mean_distortion": 0.30742381078003633,
+      "mean_optimality_gap": 0.06364713898491504,
+      "deadline_completion_rate": 1.0,
+      "mean_runtime_ms": 0.025427569376401424
+    }
+  ]
+}

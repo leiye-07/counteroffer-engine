@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "counteroffer-engine"
+version = "0.1.0"
+description = "Constraint-based counteroffer generation experiment for credit underwriting"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+run-counteroffer-experiment = "counteroffer_engine.experiment:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
